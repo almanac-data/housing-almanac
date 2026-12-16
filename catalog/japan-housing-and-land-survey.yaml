@@ -37,6 +37,12 @@ observed:
   fingerprint_result: no-baseline
 recovery:
 - via: wayback
+  url: https://web.archive.org/web/20261105223541/https://www.stat.go.jp/english/data/jyutaku/index.html
+  authenticity: timestamped
+  permission: ok
+  captured: '2026-11-05'
+  notes: 'Recorded by scripts/capture_archives.py on 2026-12-16: the newest existing capture (Save Page Now returned 200).'
+- via: wayback
   url: https://web.archive.org/web/20260915230113/https://www.stat.go.jp/english/data/jyutaku/index.html
   authenticity: timestamped
   permission: ok
